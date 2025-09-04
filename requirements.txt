@@ -1,0 +1,6 @@
+opencv-python>=4.8.0
+numpy>=1.21.0
+pyttsx3>=2.90
+webcolors>=1.13
+scipy>=1.9.0
+pillow>=9.0.0
